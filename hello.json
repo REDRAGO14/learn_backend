@@ -1,0 +1,11 @@
+{
+    "id": 101,
+    "username": "backend_wiz",
+    "bio": "Learning the request/response cycle",
+    "roles": ["student", "coder"],
+    "stats": {
+        "points": 450,
+        "achievements": 3
+    },
+    "active": true
+}
